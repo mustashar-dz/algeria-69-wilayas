@@ -1,0 +1,16 @@
+{
+  "name": "algeria-69-wilayas",
+  "version": "1.0.0",
+  "description": "Algeria's 69 wilayas in Arabic and French, with a fallback for systems still on 58 or 48",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" }, "./data/wilayas.json": "./data/wilayas.json" },
+  "files": ["index.js", "index.d.ts", "data"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["algeria", "wilaya", "wilayas", "dz", "69-wilayas", "arabic", "ecommerce"],
+  "author": "Mustashar (https://mustashar.org)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/mustashar-dz/algeria-69-wilayas.git" },
+  "engines": { "node": ">=20.10" }
+}
