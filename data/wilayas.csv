@@ -1,0 +1,70 @@
+﻿code,name_ar,name_fr,name_en,parent,generation,lat,lon
+01,أدرار,Adrar,Adrar,,48,27.87,-0.29
+02,الشلف,Chlef,Chlef,,48,36.165,1.335
+03,الأغواط,Laghouat,Laghouat,,48,33.8,2.865
+04,أم البواقي,Oum El Bouaghi,Oum El Bouaghi,,48,35.875,7.11
+05,باتنة,Batna,Batna,,48,35.555,6.174
+06,بجاية,Béjaïa,Béjaïa,,48,36.75,5.084
+07,بسكرة,Biskra,Biskra,,48,34.85,5.728
+08,بشار,Béchar,Béchar,,48,31.617,-2.217
+09,البليدة,Blida,Blida,,48,36.47,2.83
+10,البويرة,Bouira,Bouira,,48,36.375,3.9
+11,تمنراست,Tamanrasset,Tamanrasset,,48,22.785,5.523
+12,تبسة,Tébessa,Tébessa,,48,35.404,8.124
+13,تلمسان,Tlemcen,Tlemcen,,48,34.878,-1.315
+14,تيارت,Tiaret,Tiaret,,48,35.371,1.317
+15,تيزي وزو,Tizi Ouzou,Tizi Ouzou,,48,36.712,4.046
+16,الجزائر,Alger,Algiers,,48,36.753,3.058
+17,الجلفة,Djelfa,Djelfa,,48,34.673,3.263
+18,جيجل,Jijel,Jijel,,48,36.82,5.766
+19,سطيف,Sétif,Sétif,,48,36.19,5.414
+20,سعيدة,Saïda,Saïda,,48,34.83,0.151
+21,سكيكدة,Skikda,Skikda,,48,36.876,6.909
+22,سيدي بلعباس,Sidi Bel Abbès,Sidi Bel Abbès,,48,35.19,-0.63
+23,عنابة,Annaba,Annaba,,48,36.9,7.766
+24,قالمة,Guelma,Guelma,,48,36.462,7.426
+25,قسنطينة,Constantine,Constantine,,48,36.365,6.615
+26,المدية,Médéa,Médéa,,48,36.264,2.753
+27,مستغانم,Mostaganem,Mostaganem,,48,35.931,0.089
+28,المسيلة,M'Sila,M'Sila,,48,35.706,4.542
+29,معسكر,Mascara,Mascara,,48,35.398,0.14
+30,ورقلة,Ouargla,Ouargla,,48,31.95,5.325
+31,وهران,Oran,Oran,,48,35.697,-0.633
+32,البيض,El Bayadh,El Bayadh,,48,33.683,1.02
+33,إليزي,Illizi,Illizi,,48,26.483,8.467
+34,برج بوعريريج,Bordj Bou Arréridj,Bordj Bou Arréridj,,48,36.073,4.761
+35,بومرداس,Boumerdès,Boumerdès,,48,36.766,3.477
+36,الطارف,El Tarf,El Tarf,,48,36.767,8.314
+37,تندوف,Tindouf,Tindouf,,48,27.674,-8.147
+38,تيسمسيلت,Tissemsilt,Tissemsilt,,48,35.607,1.811
+39,الوادي,El Oued,El Oued,,48,33.356,6.863
+40,خنشلة,Khenchela,Khenchela,,48,35.436,7.143
+41,سوق أهراس,Souk Ahras,Souk Ahras,,48,36.286,7.951
+42,تيبازة,Tipaza,Tipaza,,48,36.589,2.447
+43,ميلة,Mila,Mila,,48,36.45,6.264
+44,عين الدفلى,Aïn Defla,Aïn Defla,,48,36.264,1.968
+45,النعامة,Naâma,Naâma,,48,33.267,-0.317
+46,عين تموشنت,Aïn Témouchent,Aïn Témouchent,,48,35.297,-1.14
+47,غرداية,Ghardaïa,Ghardaïa,,48,32.49,3.674
+48,غليزان,Relizane,Relizane,,48,35.737,0.556
+49,تيميمون,Timimoun,Timimoun,01,58,29.263,0.241
+50,برج باجي مختار,Bordj Badji Mokhtar,Bordj Badji Mokhtar,01,58,21.328,0.955
+51,أولاد جلال,Ouled Djellal,Ouled Djellal,07,58,34.418,5.069
+52,بني عباس,Béni Abbès,Béni Abbès,08,58,30.131,-2.167
+53,عين صالح,In Salah,In Salah,11,58,27.197,2.483
+54,عين قزام,In Guezzam,In Guezzam,11,58,19.567,5.767
+55,تقرت,Touggourt,Touggourt,30,58,33.105,6.058
+56,جانت,Djanet,Djanet,33,58,24.554,9.484
+57,المغير,El M'Ghair,El M'Ghair,39,58,33.95,5.92
+58,المنيعة,El Menia,El Menia,47,58,30.583,2.883
+59,أفلو,Aflou,Aflou,03,69,34.11,2.1
+60,بريكة,Barika,Barika,05,69,35.389,5.366
+61,القنطرة,El Kantara,El Kantara,07,69,35.22,5.71
+62,بئر العاتر,Bir El Ater,Bir El Ater,12,69,34.745,8.06
+63,العريشة,El Aricha,El Aricha,13,69,34.22,-1.27
+64,قصر الشلالة,Ksar Chellala,Ksar Chellala,14,69,35.21,2.32
+65,عين وسارة,Aïn Ouessara,Aïn Ouessara,17,69,35.45,2.905
+66,مسعد,Messaad,Messaad,17,69,34.15,3.5
+67,قصر البخاري,Ksar El Boukhari,Ksar El Boukhari,26,69,35.89,2.75
+68,بوسعادة,Bou Saâda,Bou Saâda,28,69,35.21,4.18
+69,الأبيض سيدي الشيخ,El Abiodh Sidi Cheikh,El Abiodh Sidi Cheikh,32,69,32.9,0.54
