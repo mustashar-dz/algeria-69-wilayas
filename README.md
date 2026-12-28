@@ -4,6 +4,8 @@
 
 The 69 wilayas in Arabic and French, as JSON, CSV and a small JavaScript module with no dependencies.
 
+![A map of Algeria that grows from 48 to 58 to 69 wilayas](preview.webp)
+
 Algeria moved from 58 to 69 wilayas in 2026. Your form may offer all 69 while your courier, your ERP or an old database still knows 58, or even 48. This module bridges the gap: every new wilaya knows which one it came from.
 
 ```js
